@@ -9,3 +9,7 @@
 **👉 เว็บไซต์: https://www.exesoiltest.com/**
 
 **👉 ขอใบเสนอราคาออนไลน์: https://www.exesoiltest.com/quotation/**
+
+**👉 Seismic Test: https://seismic-test.com/**
+
+**👉 เจาะสํารวจดิน: https://เจาะสํารวจดิน.com/**
